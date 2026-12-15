@@ -11,14 +11,26 @@
 <p align="center">
   <strong>Electrical, Electronics & Mechanical Engineering Solutions</strong>
   <br>
-  <em>Powering homes, businesses and industries through reliable engineering solutions.</em>
+  <em>Engineering solutions for homes, businesses and industries.</em>
+</p>
+
+---
+
+## Website Preview
+
+<p align="center">
+  <img src="screenshot/homepage.PNG" alt="Kubernets Hub Africa Homepage" width="100%">
+</p>
+
+<p align="center">
+  <em>Official website homepage of Kubernets Hub Africa.</em>
 </p>
 
 ---
 
 ## Overview
 
-The **Kubernets Hub Africa Website** is a corporate web platform developed to establish the company's online presence, showcase its engineering capabilities, and provide clients with an accessible channel to explore its services and make enquiries.
+The **Kubernets Hub Africa Website** is a corporate web platform developed to establish the company's digital presence, showcase its engineering capabilities, and provide clients with an accessible channel to explore its services and make enquiries.
 
 Kubernets Hub Africa specialises in providing electrical, electronics and mechanical engineering solutions across domestic, commercial and industrial environments.
 
@@ -32,33 +44,33 @@ The website serves as a central platform for presenting the company's service po
 
 - **Corporate Landing Page:** Professional homepage introducing the company, its engineering capabilities, and core services.
 - **Company Profile:** Dedicated section highlighting the company's background, experience, and engineering expertise.
-- **Engineering Services Showcase:** Structured presentation of the company's electrical, electronics, mechanical, and renewable energy services.
+- **Engineering Services Showcase:** Structured presentation of electrical, electronics, mechanical, and renewable energy services.
 - **Projects Portfolio:** Dedicated section for showcasing engineering projects and completed work.
 - **Interactive Hero Slider:** Rotating banners highlighting key services and company offerings.
-- **Frequently Asked Questions:** Informational section addressing common customer questions about solar installations, electrical services, and maintenance.
-- **Contact Forms:** Integrated enquiry forms allowing prospective clients to submit questions and service requests.
+- **Frequently Asked Questions:** Informational section addressing common customer questions.
+- **Contact Forms:** Enquiry facilities allowing prospective clients to submit questions and service requests.
 - **Google Maps Integration:** Location information to help clients find the company's premises.
-- **Newsletter Subscription:** Subscription interface for receiving company updates and promotions.
-- **Responsive Interface:** Website layout designed to accommodate different screen sizes and devices.
-- **Contact Integration:** Direct access to the company's telephone and email communication channels.
+- **Newsletter Subscription:** Subscription interface for company updates and promotions.
+- **Responsive Interface:** Layout designed to accommodate desktop, tablet, and mobile devices.
+- **Contact Integration:** Access to the company's telephone and email communication channels.
 
 ## Engineering Services
 
-The website highlights the company's capabilities across several engineering disciplines.
+The website showcases the company's capabilities across several engineering disciplines.
 
 | Service | Description |
 |---|---|
 | UPS & Solar Systems | Design, installation, commissioning, repairs, and maintenance of backup power and solar energy systems. |
-| Solar Borehole Systems | Solar-powered water pumping solutions, including design, installation, commissioning, and maintenance. |
-| Distribution Lines | Electrical distribution infrastructure design, installation, commissioning, and maintenance. |
+| Solar Borehole Systems | Solar-powered water pumping solutions, including design, installation, and maintenance. |
+| Distribution Lines | Electrical distribution infrastructure installation, commissioning, and maintenance. |
 | Alarm & CCTV Systems | Security system installation and related technical services. |
 | Electrical Installations | Domestic, commercial, and industrial electrical installations and maintenance. |
 | Standby Generators | Generator installation, commissioning, repairs, and maintenance. |
-| Electrical & Electronics Engineering | Troubleshooting, fault diagnosis, repairs, and engineering support for electrical and electronic systems. |
+| Electrical & Electronics Engineering | Troubleshooting, fault diagnosis, repairs, and engineering support. |
 
-## Website Sections
+## Website Structure
 
-The website is organised into the following main sections:
+The website is organised into the following main pages:
 
 | Page | Purpose |
 |---|---|
@@ -66,57 +78,86 @@ The website is organised into the following main sections:
 | About Us | Company background, experience, expertise, and frequently asked questions. |
 | Services | Overview of the engineering services offered. |
 | Projects | Presentation of the company's engineering projects. |
+| Store | Online product and store interface. |
 | Contact | Contact information, location, and customer enquiry facilities. |
 
 ## Technology Stack
 
-The website is built around a web-based interface designed to communicate the company's engineering services and provide an accessible user experience.
+The project uses web development technologies to deliver a responsive and interactive corporate website.
 
-The exact implementation technologies and supporting libraries should be documented against the repository source code.
+The implementation technologies and supporting libraries can be identified from the project's source files.
+
+## Project Structure
+
+```text
+kubernetshub/
+│
+├── css/                     # Stylesheets and styling resources
+│
+├── fonts/                   # Custom fonts and icon fonts
+│
+├── images/                  # Website images and visual assets
+│
+├── js/                      # JavaScript files and libraries
+│
+├── screenshot/              # Project screenshots
+│   └── homepage.PNG         # Homepage preview
+│
+├── video/                   # Video assets
+│
+├── index.html               # Main landing page
+├── about-us.html            # Company profile
+├── contact.html             # Contact page
+├── projects.html            # Projects portfolio
+├── store.html               # Store page
+│
+└── README.md                # Project documentation
+```
 
 ## Getting Started
 
-To work with the project locally, you will need:
+The project can be run locally using a modern web browser and a local development environment.
 
-- A modern web browser.
-- Git.
-- Visual Studio Code or another code editor.
+### Prerequisites
 
-### Running Locally
+- Git
+- Visual Studio Code or another code editor
+- A modern web browser
+- Live Server extension (recommended)
 
-If you have access to the project's source repository:
-
-1. Clone the repository.
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-2. Navigate into the project directory.
+### 1. Clone the Repository
 
 ```bash
-cd KubernetsHub
+git clone https://github.com/Munaxxe/kubernetshub.git
 ```
 
-3. Open the project in Visual Studio Code.
+### 2. Navigate to the Project Directory
+
+```bash
+cd kubernetshub
+```
+
+### 3. Open the Project
 
 ```bash
 code .
 ```
 
-4. Launch the website using your preferred local development server or browser.
+### 4. Run Locally
 
-## Contact Information
+Open `index.html` in your preferred browser.
 
-**Kubernets Hub Africa**
+Alternatively, use the Live Server extension in Visual Studio Code for a better local development experience.
 
-| Contact | Details |
-|---|---|
-| Address | 12883 Maranatha, Harare, Zimbabwe |
-| Telephone | 0774 686 627 |
-| Alternative | 0712 763 488 |
-| Email | info.khubazim@gmail.com |
-| Website | https://kubernetshub.co.zw/ |
+## Deployment
+
+The website is publicly accessible through its custom domain.
+
+**Production URL:** [https://kubernetshub.co.zw/](https://kubernetshub.co.zw/)
+
+The source code is maintained in the GitHub repository:
+
+[github.com/Munaxxe/kubernetshub](https://github.com/Munaxxe/kubernetshub)
 
 ## Developer
 
@@ -124,7 +165,7 @@ code .
 
 An Electrical and Mechatronic Engineering professional with interests in embedded systems, instrumentation and control, industrial automation, renewable energy, and software development.
 
-This project reflects an interest in combining engineering knowledge with digital technologies to help businesses establish a stronger online presence and communicate their technical capabilities effectively.
+This project demonstrates the application of digital technologies and web development in helping engineering businesses establish a stronger online presence, communicate their technical capabilities, and connect with potential clients.
 
 <p align="left">
   <a href="https://github.com/Munaxxe">
@@ -137,7 +178,7 @@ This project reflects an interest in combining engineering knowledge with digita
 
 ## Acknowledgements
 
-This project draws on established web development technologies and tools that support modern website design and development.
+This project makes use of established web development technologies, frameworks, libraries, and open-source resources.
 
 ---
 
@@ -147,4 +188,6 @@ This project draws on established web development technologies and tools that su
   <em>Engineering Solutions for Homes, Businesses and Industries.</em>
   <br><br>
   <a href="https://kubernetshub.co.zw/">Visit Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Munaxxe/kubernetshub">View Repository</a>
 </p>
